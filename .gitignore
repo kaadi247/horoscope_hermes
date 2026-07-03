@@ -1,0 +1,13 @@
+# Never commit real credentials
+.env
+
+# Logs generated at runtime
+*.log
+cron.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS clutter
+.DS_Store
